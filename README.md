@@ -7,6 +7,7 @@ Third-year Agricultural Intelligence Engineering student at KMITL with hands-on 
 King Mongkut's Institute of Technology Ladkrabang (KMITL)
 B.Eng. in Agricultural Intelligence Engineering
 
+## Project
 [Bae garden Website](https://github.com/patthawee21/agriflow-dashboard): An agricultural management dashboard designed for real-time monitoring, data visualization, and optimizing garden operations.
 
 [Watermark 200ss Via LoRa P2P](https://github.com/patthawee21/LoRa_project): A long-range, low-power wireless communication system developed for IoT data transmission and remote sensor networking.
