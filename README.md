@@ -1,17 +1,14 @@
 # My name is Panyawat Chancharoen
 
----
 ## Professional summary
 Third-year Agricultural Intelligence Engineering student at KMITL with hands-on experience in IoT, Python programming, data analysis, and smart agriculture projects. Experienced in developing IoT-based solutions, supporting laboratory experiments, and coordinating student activities. Strong communication, fast-learning, and
 
 problem-solving skills, with a strong interest in applying engineering and technology to create practical solutions.
 
----
 ## Education
 King Mongkut's Institute of Technology Ladkrabang (KMITL)
 B.Eng. in Agricultural Intelligence Engineering
 
----
 [Bae garden Website](https://github.com/patthawee21/agriflow-dashboard): An agricultural management dashboard designed for real-time monitoring, data visualization, and optimizing garden operations.
 [Watermark 200ss Via LoRa P2P](https://github.com/patthawee21/LoRa_project): A long-range, low-power wireless communication system developed for IoT data transmission and remote sensor networking.
 [Spaced Repetition](https://github.com/patthawee21/Spaced-Repetition): A learning tool that applies the spaced repetition algorithm to schedule reviews effectively and improve long-term memory retention.
