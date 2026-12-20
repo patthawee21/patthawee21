@@ -8,9 +8,13 @@ King Mongkut's Institute of Technology Ladkrabang (KMITL)
 B.Eng. in Agricultural Intelligence Engineering
 
 [Bae garden Website](https://github.com/patthawee21/agriflow-dashboard): An agricultural management dashboard designed for real-time monitoring, data visualization, and optimizing garden operations.
+
 [Watermark 200ss Via LoRa P2P](https://github.com/patthawee21/LoRa_project): A long-range, low-power wireless communication system developed for IoT data transmission and remote sensor networking.
+
 [Spaced Repetition](https://github.com/patthawee21/Spaced-Repetition): A learning tool that applies the spaced repetition algorithm to schedule reviews effectively and improve long-term memory retention.
+
 [Sumo Robot](https://github.com/patthawee21/Ninja-X-Sumo): An autonomous combat robot engineered for high-torque maneuverability, real-time opponent detection, and competitive sumo matches.
+
 [Community book](https://github.com/patthawee21/Community-Chat): A collaborative platform connecting readers and community members to share discussions, book recommendations, and real-time chats.
 
 ---
