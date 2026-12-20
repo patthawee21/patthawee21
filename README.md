@@ -1,9 +1,7 @@
 # My name is Panyawat Chancharoen
 
 ## Professional summary
-Third-year Agricultural Intelligence Engineering student at KMITL with hands-on experience in IoT, Python programming, data analysis, and smart agriculture projects. Experienced in developing IoT-based solutions, supporting laboratory experiments, and coordinating student activities. Strong communication, fast-learning, and
-
-problem-solving skills, with a strong interest in applying engineering and technology to create practical solutions.
+Third-year Agricultural Intelligence Engineering student at KMITL with hands-on experience in IoT, Python programming, data analysis, and smart agriculture projects. Experienced in developing IoT-based solutions, supporting laboratory experiments, and coordinating student activities. Strong communication, fast-learning, and problem-solving skills, with a strong interest in applying engineering and technology to create practical solutions.
 
 ## Education
 King Mongkut's Institute of Technology Ladkrabang (KMITL)
